@@ -1,0 +1,11 @@
+variable,importancia,grupo
+tipo_usuario,0.19205743646570073,Persona
+rol,0.08204354842455214,Persona
+tipo_siniestro,0.06578041494796567,Siniestro
+zona,0.028524752354420493,Siniestro
+grupo_edad,0.017295962142168043,Persona
+franja_horaria,0.012847052645341129,Siniestro
+ubicacion_via,0.005347508850272753,Siniestro
+region,0.0027924626647384044,Siniestro
+sexo,0.002765294766115922,Persona
+dia,0.0006537141024563154,Siniestro

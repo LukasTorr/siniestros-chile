@@ -1,0 +1,59 @@
+{
+  "siniestros": {
+    "registros_originales": 436521,
+    "columnas_originales": 36,
+    "columnas_eliminadas": [
+      "FID",
+      "Calle_Uno",
+      "Calle_Dos",
+      "Ruta",
+      "Número",
+      "Ubicación",
+      "Dirección",
+      "Siniestro"
+    ],
+    "duplicados_identicos_salvo_id": 830,
+    "duplicados_logicos_eliminados": 1114,
+    "pct_horas_en_punto": 21.3,
+    "distribucion_gravedad": {
+      "Sin lesionados": 255294,
+      "Leve": 120073,
+      "Grave": 35799,
+      "Menos grave": 16378,
+      "Fatal": 7863
+    },
+    "ubicacion_valores_originales": 207,
+    "ubicacion_categorias_finales": 9,
+    "ubicacion_sin_dato": 7,
+    "zona_vs_tipo_via_discrepantes": 22280,
+    "coordenadas_dudosas": 616,
+    "siniestros_mas_30_lesionados": 15,
+    "registros_finales": 435407,
+    "columnas_finales": 37
+  },
+  "personas": {
+    "personas_originales": 770414,
+    "siniestros_en_puente": 385399,
+    "registros_vacios_eliminados": 1305,
+    "filas_identicas_conservadas": 3763,
+    "edad_no_informada_999": 88868,
+    "edad_imposible_anulada": 29,
+    "dados_a_la_fuga": 31572,
+    "consecuencia_personas": {
+      "Ileso": 526417,
+      "Leve": 178423,
+      "Grave": 37619,
+      "Menos grave": 18658,
+      "Fallecido": 7992
+    },
+    "pct_pares_consistentes": 99.4,
+    "siniestros_puente_enlazados": 366611,
+    "pct_siniestros_enlazados": 95.1,
+    "comunas_sin_siniestros_georreferenciados": [
+      "Melipilla"
+    ],
+    "pct_personas_enlazadas": 95.2,
+    "personas_finales": 769109,
+    "columnas_finales": 26
+  }
+}

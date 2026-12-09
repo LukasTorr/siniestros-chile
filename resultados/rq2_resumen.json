@@ -1,0 +1,51 @@
+{
+  "n_train": 348320,
+  "n_test": 87080,
+  "tasa_base": 0.1002779053743684,
+  "n_variables": 52,
+  "mejores_parametros": {
+    "Regresión logística": {
+      "logisticregression__C": 1.0
+    },
+    "Árbol de decisión": {
+      "max_depth": 14,
+      "min_samples_leaf": 200
+    },
+    "Random Forest": {
+      "max_depth": 12,
+      "max_features": "sqrt",
+      "min_samples_leaf": 10
+    },
+    "XGBoost": {
+      "learning_rate": 0.05,
+      "max_depth": 4
+    },
+    "Gradient boosting (HGB)": {
+      "learning_rate": 0.08,
+      "max_leaf_nodes": 31
+    }
+  },
+  "umbrales_cv": {
+    "Regresión logística": 0.6531466533904805,
+    "Árbol de decisión": 0.6538481348886307,
+    "Random Forest": 0.6351562519833736,
+    "XGBoost": 0.6787771582603455,
+    "Gradient boosting (HGB)": 0.680591878919108
+  },
+  "mejor_modelo": "Gradient boosting (HGB)",
+  "con_causa_hgb": {
+    "auc_pr": 0.3656138213769772,
+    "auc_roc": 0.8231503582066325,
+    "recall": 0.7966101694915254
+  },
+  "temporal_hgb": {
+    "n_train": 294763,
+    "n_test": 140637,
+    "auc_pr": 0.3532552624941629,
+    "auc_roc": 0.8252866681619647,
+    "recall": 0.8195940499743534,
+    "precision": 0.2292383997376619,
+    "tasa_grave_test": 0.0970370528381578
+  },
+  "segundos": 547
+}

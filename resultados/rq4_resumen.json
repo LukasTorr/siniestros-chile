@@ -1,0 +1,34 @@
+{
+  "personas": 737524,
+  "siniestros": 381408,
+  "tasa_base": 0.061673925187519324,
+  "n_train": 590020,
+  "n_test": 147504,
+  "n_variables": 57,
+  "mejores_parametros": {
+    "Gradient boosting (HGB)": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    },
+    "Random Forest": {
+      "max_depth": 20,
+      "min_samples_leaf": 20
+    },
+    "Regresión logística": {
+      "logisticregression__C": 0.1
+    },
+    "Árbol de decisión": {
+      "max_depth": 14,
+      "min_samples_leaf": 100
+    }
+  },
+  "mejor_modelo": "Random Forest",
+  "arbol_prof4": {
+    "auc_pr": 0.24639600933835887,
+    "auc_roc": 0.827862511161934
+  },
+  "reglas_total": 1633,
+  "reglas_seleccionadas": 88,
+  "pct_vehiculo_liviano": 0.03554466522191889,
+  "segundos": 164
+}

@@ -1,0 +1,20 @@
+{
+  "transacciones": 435400,
+  "tasa_base": 0.1002779053743684,
+  "items": 42,
+  "seleccion": {
+    "reglas_lift_mayor_1": 354,
+    "lift_mayor_1_5": 275,
+    "y_no_redundantes": 35,
+    "y_no_triviales": 31
+  },
+  "estabilidad": {
+    "reglas_periodo_1": 594,
+    "reglas_periodo_2": 570,
+    "reglas_en_ambos": 537,
+    "spearman_lift": 0.9939121085813067,
+    "top50_p1_presentes_en_p2": 47,
+    "top50_p1_con_lift_1_5_en_p2": 47,
+    "dif_media_abs_confianza": 0.009505186900707405
+  }
+}

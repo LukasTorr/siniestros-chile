@@ -1,0 +1,15 @@
+{
+  "comunas": 300,
+  "k": 4,
+  "silueta_k4": 0.22212476016788435,
+  "davies_bouldin_k4": 1.5995273051881702,
+  "calinski_k4": 91.17592940671751,
+  "ari_bootstrap_k4": 0.6148048711408807,
+  "ari_kmeans_ward": 0.5955030702804517,
+  "jaccard": {
+    "Rurales con más siniestros de noche": 0.6127777152360554,
+    "Urbanas de alto volumen": 0.9393972004699656,
+    "Intermedias con más atropellos": 0.6410140878276543,
+    "Rurales con curvas (las más letales)": 0.5608453588075155
+  }
+}

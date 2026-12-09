@@ -1,0 +1,16 @@
+perfil,personas_entrenamiento,pct_muerto_o_grave
+tipo_usuario ≠ Motociclista y rol ≠ Conductor y tipo_siniestro = Atropello y zona ≠ Urbana,2867,0.5517963027554935
+tipo_usuario = Motociclista y zona ≠ Urbana y region ≠ Maule y tipo_siniestro = Choque,585,0.48547008547008547
+tipo_usuario = Motociclista y zona = Urbana y grupo_edad ≠ No informada y franja_horaria = Madrugada (0-5),1544,0.41321243523316065
+tipo_usuario = Motociclista y zona ≠ Urbana y region ≠ Maule y tipo_siniestro ≠ Choque,3587,0.4042375243936437
+tipo_usuario ≠ Motociclista y rol = Conductor y tipo_usuario = Ciclista y zona = Rural,1214,0.3649093904448105
+tipo_usuario = Motociclista y zona ≠ Urbana y region = Maule,961,0.32362122788761705
+tipo_usuario ≠ Motociclista y rol ≠ Conductor y tipo_siniestro = Atropello y zona = Urbana,20075,0.26097135740971356
+tipo_usuario = Motociclista y zona = Urbana y grupo_edad ≠ No informada y franja_horaria ≠ Madrugada (0-5),22892,0.24646164598986545
+tipo_usuario ≠ Motociclista y rol = Conductor y tipo_usuario = Ciclista y zona ≠ Rural,9933,0.1760797342192691
+tipo_usuario ≠ Motociclista y rol ≠ Conductor y tipo_siniestro ≠ Atropello y zona = Rural,37148,0.15360180898029505
+tipo_usuario ≠ Motociclista y rol ≠ Conductor y tipo_siniestro ≠ Atropello y zona ≠ Rural,37858,0.08191135295049923
+tipo_usuario ≠ Motociclista y rol = Conductor y tipo_usuario ≠ Ciclista y zona ≠ Urbana,101793,0.06015148389378445
+tipo_usuario = Motociclista y zona = Urbana y grupo_edad = No informada y franja_horaria ≠ Tarde (12-17),1157,0.058772687986171135
+tipo_usuario = Motociclista y zona = Urbana y grupo_edad = No informada y franja_horaria = Tarde (12-17),632,0.03322784810126582
+tipo_usuario ≠ Motociclista y rol = Conductor y tipo_usuario ≠ Ciclista y zona = Urbana,347774,0.011593736161990258
