@@ -2,6 +2,8 @@
 
 Ejecutar desde la carpeta del repositorio:
     streamlit run app.py
+
+Autores: Lukas Torres y Cristian Gutiérrez · Minería de Datos, Universidad de Tarapacá (2026).
 """
 from pathlib import Path
 import json

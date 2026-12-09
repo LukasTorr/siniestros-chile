@@ -6,6 +6,8 @@ categóricas: ambas bases completas, sin muestreo, en unos pocos MB.
 
 Entradas : data/processed/siniestros_limpio.csv, personas_limpio.csv, bitacora_*.json
 Salidas  : resultados/app_siniestros.parquet, app_personas.parquet, calidad.json
+
+Autores: Lukas Torres y Cristian Gutiérrez · Minería de Datos, Universidad de Tarapacá (2026).
 """
 from pathlib import Path
 import json

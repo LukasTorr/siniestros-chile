@@ -11,6 +11,8 @@ Complementa a 03_modelos.py (que genera resultados/reglas.csv para la app) con:
 Entrada : data/processed/siniestros_limpio.csv
 Salidas : resultados/rq1_sensibilidad.csv | rq1_seleccion.csv | rq1_estabilidad.csv | rq1_resumen.json
           visualizaciones/rq1_*.png
+
+Autores: Lukas Torres y Cristian Gutiérrez · Minería de Datos, Universidad de Tarapacá (2026).
 """
 from itertools import combinations
 from pathlib import Path

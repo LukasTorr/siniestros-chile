@@ -7,6 +7,8 @@ Entradas:
 Salidas:
     data/processed/personas_limpio.csv
     data/processed/bitacora_personas.json
+
+Autores: Lukas Torres y Cristian Gutiérrez · Minería de Datos, Universidad de Tarapacá (2026).
 """
 from pathlib import Path
 import json

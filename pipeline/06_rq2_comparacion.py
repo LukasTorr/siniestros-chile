@@ -17,6 +17,8 @@ Además:
 Entrada : data/processed/siniestros_limpio.csv
 Salidas : resultados/rq2_*.csv | rq2_resumen.json, visualizaciones/rq2_*.png
 Tiempo  : unos 25 minutos con 8 núcleos.
+
+Autores: Lukas Torres y Cristian Gutiérrez · Minería de Datos, Universidad de Tarapacá (2026).
 """
 from pathlib import Path
 import json

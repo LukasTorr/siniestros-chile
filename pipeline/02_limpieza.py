@@ -3,6 +3,8 @@
 Entrada : data/raw/siniestros_conaset_2020_2025.csv
 Salida  : data/processed/siniestros_limpio.csv
           data/processed/bitacora_limpieza.json  (conteos de cada paso)
+
+Autores: Lukas Torres y Cristian Gutiérrez · Minería de Datos, Universidad de Tarapacá (2026).
 """
 from pathlib import Path
 import json

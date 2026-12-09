@@ -18,6 +18,8 @@ Entrada : data/processed/personas_limpio.csv (02b_limpieza_personas.py)
 Salidas : resultados/rq4_*.csv | rq4_resumen.json, visualizaciones/rq4_*.png
 Tiempo  : unos 20 minutos con 8 núcleos. Con --reusar se leen los modelos ya evaluados
           (rq4_ajuste, rq4_prueba, rq4_importancia) y solo se rehacen los pasos 4 y 5.
+
+Autores: Lukas Torres y Cristian Gutiérrez · Minería de Datos, Universidad de Tarapacá (2026).
 """
 from itertools import combinations
 from pathlib import Path

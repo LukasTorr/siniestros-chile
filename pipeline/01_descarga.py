@@ -6,6 +6,8 @@ Cada servicio entrega un máximo de registros por consulta, así que se pagina.
 Uso:
     python pipeline/01_descarga.py            # descarga las tres bases
     python pipeline/01_descarga.py personas   # solo una
+
+Autores: Lukas Torres y Cristian Gutiérrez · Minería de Datos, Universidad de Tarapacá (2026).
 """
 from pathlib import Path
 import sys

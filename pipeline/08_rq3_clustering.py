@@ -10,6 +10,8 @@
 Entrada : resultados/comunas_clusters.csv (perfil y grupo de cada comuna),
           data/processed/siniestros_limpio.csv (solo para el punto 4)
 Salidas : resultados/rq3_*.csv | rq3_resumen.json, visualizaciones/rq3_*.png
+
+Autores: Lukas Torres y Cristian Gutiérrez · Minería de Datos, Universidad de Tarapacá (2026).
 """
 from pathlib import Path
 import json

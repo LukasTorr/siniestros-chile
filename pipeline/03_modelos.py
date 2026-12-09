@@ -1,4 +1,4 @@
-"""Seminario de visualización: aplica las tres técnicas sobre la base del proyecto
+"""Aplica las tres técnicas (reglas, clasificación y clustering) sobre la base de siniestros
 y guarda sus resultados para visualizarlos después.
 
 Entrada : data/processed/siniestros_limpio.csv
@@ -10,6 +10,8 @@ Salidas : resultados/
     shap_valores.npz           valores SHAP de una muestra de prueba
     comunas_clusters.csv       perfil de cada comuna y su grupo
     clusters_resumen.csv / clustering_k.csv
+
+Autores: Lukas Torres y Cristian Gutiérrez · Minería de Datos, Universidad de Tarapacá (2026).
 """
 from pathlib import Path
 import json

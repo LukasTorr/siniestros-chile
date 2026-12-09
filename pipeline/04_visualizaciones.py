@@ -1,7 +1,9 @@
-"""Seminario de visualización: genera las visualizaciones estáticas (PNG) e
+"""Genera las visualizaciones estáticas (PNG) e
 interactivas (HTML) de las tres técnicas a partir de resultados/.
 
 Salida: visualizaciones/
+
+Autores: Lukas Torres y Cristian Gutiérrez · Minería de Datos, Universidad de Tarapacá (2026).
 """
 from pathlib import Path
 import json

@@ -8,6 +8,8 @@ Salidas:
     visualizaciones/reg_interactivo.html     versión interactiva (Plotly)
 
 Ejecutar:  python pipeline/05_regresion.py  (después de 03_modelos.py y 04_visualizaciones.py)
+
+Autores: Lukas Torres y Cristian Gutiérrez · Minería de Datos, Universidad de Tarapacá (2026).
 """
 from pathlib import Path
 import json
