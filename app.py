@@ -37,13 +37,13 @@ def modelo():
     return m["modelo"], m["columnas"], shap.TreeExplainer(m["modelo"])
 
 
-@st.cache_data
+@st.cache_resource  # se comparte sin copiar: las tablas solo se leen, nunca se modifican
 def cargar_bases():
     s = pd.read_parquet(RES / "app_siniestros.parquet")
     p = pd.read_parquet(RES / "app_personas.parquet")
     for df in (s, p):  # las columnas categóricas se pasan a texto para filtrar sin sorpresas
         for c in df.select_dtypes("category"):
-            df[c] = df[c].astype(str)
+            df[c] = df[c].astype("string[pyarrow]")
     return s, p
 
 
@@ -264,9 +264,12 @@ elif pagina == "Exploración de los datos":
         fig.update_layout(xaxis_tickformat=".0%", height=max(300, 45 * len(r)))
         st.plotly_chart(fig, width="stretch")
         st.subheader("Edad de las personas involucradas")
-        fig = px.histogram(p.dropna(subset=["edad"]), x="edad", color="rol", nbins=50, barmode="stack",
-                           color_discrete_sequence=["#2b6cb0", "#38a169", "#dd6b20"],
-                           labels={"edad": "Edad", "count": "Personas", "rol": ""})
+        # se agrupa antes de graficar: así el gráfico no carga cientos de miles de puntos
+        h = (p.dropna(subset=["edad"]).assign(edad=lambda d: (d["edad"] // 2 * 2).astype(int))
+             .groupby(["edad", "rol"], observed=True).size().reset_index(name="personas"))
+        fig = px.bar(h, x="edad", y="personas", color="rol",
+                     color_discrete_sequence=["#2b6cb0", "#38a169", "#dd6b20"],
+                     labels={"edad": "Edad", "personas": "Personas", "rol": ""})
         fig.update_layout(height=330, bargap=0.05)
         st.plotly_chart(fig, width="stretch")
         st.caption("La edad falta en el 11,5% de los registros, casi siempre de conductores ilesos. "
