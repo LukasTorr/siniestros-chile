@@ -7,7 +7,7 @@ Aplicación web que muestra, en lenguaje simple, los resultados de cuatro técni
 - **Tipos de comunas (clustering):** grupos de comunas con un perfil de siniestralidad parecido.
 - **Gravedad por comuna (regresión):** qué características de una comuna van de la mano con siniestros más graves, con un simulador.
 - **Personas:** quién termina muerto o grave según su tipo de usuario, edad, sexo y rol, y cómo cambia con la zona y la hora.
-- **Exploración y conclusiones:** filtros por año, región y zona, calidad de los datos y respuesta a cada pregunta.
+- **Exploración:** filtros por año, región y zona, y calidad de los datos.
 
 Proyecto del curso Minería de Datos, Universidad de Tarapacá. Lukas Torres y Cristian Gutiérrez.
 

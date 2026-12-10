@@ -69,9 +69,9 @@ BASE = met["tasa_base_grave"]
 st.sidebar.title("🚦 Siniestros de tránsito")
 PAGINAS = ["Inicio", "Exploración de los datos", "Condiciones de riesgo (reglas)",
            "Predicción de gravedad (clasificación)", "Personas: quién termina grave",
-           "Tipos de comunas (clustering)", "Gravedad por comuna (regresión)", "Conclusiones"]
-# ?p=exploracion | reglas | clasificacion | personas | clustering | regresion | conclusiones
-CLAVES = ["inicio", "exploracion", "reglas", "clasificacion", "personas", "clustering", "regresion", "conclusiones"]
+           "Tipos de comunas (clustering)", "Gravedad por comuna (regresión)"]
+# ?p=exploracion | reglas | clasificacion | personas | clustering | regresion
+CLAVES = ["inicio", "exploracion", "reglas", "clasificacion", "personas", "clustering", "regresion"]
 atajo = CLAVES.index(st.query_params.get("p", "inicio")) if st.query_params.get("p", "inicio") in CLAVES else 0
 pagina = st.sidebar.radio("Ir a", PAGINAS, index=atajo)
 st.sidebar.caption("Datos: CONASET, siniestros 2020–2025 y personas 2020–2024 (partes de Carabineros). "
@@ -709,57 +709,3 @@ elif pagina == "Personas: quién termina grave":
                                    "...termina muerta o grave en": sel4["confianza"].map(pct),
                                    "Veces el promedio": sel4["lift"].round(1), "Personas": sel4["casos"]}),
                      width="stretch", hide_index=True, height=320)
-
-# =============================================================================
-elif pagina == "Conclusiones":
-    st.title("Conclusiones")
-    st.write("Una respuesta por pregunta, con el número que la respalda y cuánto se puede confiar en ella. "
-             "Todos los resultados son asociaciones: indican dónde se concentra la gravedad, no qué la causa.")
-
-    st.subheader("RQ1 · Las combinaciones más peligrosas")
-    c1, c2, c3 = st.columns(3)
-    c1.metric("Atropello en zona rural", "61,5%", "6,1 veces el promedio", delta_color="off")
-    c2.metric("Moto en zona rural", "44,2%", "4,4 veces el promedio", delta_color="off")
-    c3.metric("Moto en la madrugada", "43,8%", "4,4 veces el promedio", delta_color="off")
-    st.write("Las condiciones pesan más juntas que por separado: un atropello solo es grave en el 32% de los "
-             "casos y la zona rural sola en el 17%, pero juntos llegan al 61,5%. Las reglas se repiten casi "
-             "iguales en 2020–2022 y en 2023–2025 (correlación de Spearman 0,99), así que no son un accidente "
-             "de un periodo.")
-
-    st.subheader("RQ2 · Qué tan bien se puede anticipar la gravedad")
-    st.write("Gradient boosting y XGBoost empatan (AUC-PR 0,35; el azar sería 0,10) y superan por poco a la "
-             "regresión logística (0,32). El resultado se mantiene al probar con años que el modelo no vio. "
-             "El límite está en los datos: el parte no registra velocidad, cinturón ni casco, y por eso los "
-             "choques se predicen mal. **Sirve para priorizar zonas y condiciones, no para decidir sobre un "
-             "siniestro individual.**")
-
-    st.subheader("RQ3 · Tipos de comunas")
-    st.write("Las comunas se ordenan en urbanas (9,2% grave), intermedias con más atropellos (13,1%), rurales "
-             "con más siniestros de noche (14,2%) y rurales con curvas (16,8%). Las urbanas son un grupo firme; "
-             "las intermedias y las rurales nocturnas, un patrón razonable; las rurales con curvas no se repiten "
-             "bien al remuestrear y deben tomarse como tentativas. El porcentaje de siniestros rurales explica por "
-             "sí solo la mayor parte de la diferencia de gravedad entre comunas.")
-
-    st.subheader("RQ4 · Las personas")
-    c1, c2, c3 = st.columns(3)
-    c1.metric("Motociclistas", "26,8%", "muerto o grave", delta_color="off")
-    c2.metric("Peatones", "26,6%", "muerto o grave", delta_color="off")
-    c3.metric("Ocupantes de auto", "3,6%", "muerto o grave", delta_color="off")
-    st.write("Peatones y motociclistas tienen siete veces el riesgo de quien va en un auto. Un peatón atropellado "
-             "en zona rural muere o queda grave en el 57,5% de los casos. La zona rural duplica el riesgo de los "
-             "usuarios vulnerables y lo multiplica por cinco para los ocupantes de vehículos. Los mayores de 60 "
-             "y los menores de 15 están más expuestos que los adultos.")
-
-    st.subheader("Qué sugieren estos resultados")
-    st.markdown("""
-- **Rutas rurales con peatones:** cruces seguros, iluminación y bermas en los tramos donde se concentran los atropellos.
-- **Motociclistas fuera de la ciudad y de madrugada:** fiscalización de velocidad y campañas dirigidas.
-- **Comunas que se salen de lo esperado:** las que tienen más gravedad de la que predice su perfil (por ejemplo, Casablanca) son candidatas a revisión en terreno.
-""")
-    st.subheader("Limitaciones")
-    st.markdown("""
-- Los resultados son asociaciones, no causas.
-- El parte no registra velocidad real, cinturón, casco ni alcohol medido.
-- Solo cuenta como fallecido quien muere dentro de las 48 horas; la base de personas llega hasta 2024.
-- No hay datos de exposición (kilómetros recorridos), así que se compara gravedad, no riesgo por viaje.
-""")
